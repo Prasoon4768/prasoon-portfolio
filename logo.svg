@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Edits by Prasoon Favicon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#171614"/>
+  <!-- Champagne-gold timeline waveform bars + play triangle -->
+  <rect x="13" y="26" width="3.2" height="12" rx="1.6" fill="#C9A77C"/>
+  <rect x="20" y="20" width="3.2" height="24" rx="1.6" fill="#C9A77C"/>
+  <rect x="27" y="14" width="3.2" height="36" rx="1.6" fill="#C9A77C"/>
+  <rect x="34" y="22" width="3.2" height="20" rx="1.6" fill="#C9A77C"/>
+  <path d="M41.5 23l12.5 9-12.5 9z" fill="#C9A77C"/>
+</svg>
